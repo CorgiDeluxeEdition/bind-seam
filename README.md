@@ -6,19 +6,23 @@
 
 Bind Seam
 
-Last updated 2026-12-22
+Last updated 2026-12-23
 
-### What the app uses
+### In short
 
-Bind Seam keeps the sizes you type (quilt, strips, spare and corner clearance), your units and your appearance choice on your device, so they are there next time. It asks for no permissions and sends nothing to the developer. It has no account, ads, analytics or tracking.
+The sizes you type stay on your device. Bind Seam has no account, ads, analytics or tracking. It asks for no permissions and sends nothing to the developer.
+
+### What the app keeps
+
+On your device the app keeps the sizes of your quilt and your strips, how far a join stays from a corner, your spare for the ends, inches or centimeters, your binding cloth, and light or dark, so that everything is there next time. It also counts how often you watched the binding go around, and on how many days, so that Apple’s question for a rating comes rarely.
 
 ### Sharing and services
 
-Everything in the app is free and there is nothing to buy. There is no sync. The list of strips and joins leaves the app only when you share it, and then goes where you choose.
+The list of strips and joins leaves the app only when you share it, and then goes where you choose. There is no sync. Everything in the app is free, and there is nothing to buy.
 
 ### Keeping and deleting data
 
-Your sizes stay until you change them, choose Start over in Settings or delete the app. Your device's own backup may include them.
+Your sizes stay until you change them, choose “Start over with the example” in Settings, or delete the app. Deleting the app deletes everything it keeps on the device. Your device’s own backup may include your sizes.
 
 ### This website and support
 
